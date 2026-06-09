@@ -1,0 +1,18 @@
+addi s1,zero,0
+addi s2,zero,0
+addi t0,zero,0
+addi t1,zero,9
+addi t2,t0,0
+loop: bge t0,t1,end
+lw t3,0(t2)
+sltu 4,s2,t3
+beq t4,zero,update
+add s2,t3,zero
+update:addi t2,t2,4
+addi t0,t0,1
+jal loop
+end
+
+
+
+t3<- A[i]      s1<-A         s2<- max       t0<- i        t1<- 9      t2<- i+4k

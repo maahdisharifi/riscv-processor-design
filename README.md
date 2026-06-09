@@ -1,2 +1,3 @@
-# computer architecture course
+# RISC-V Processor and Hardware Design Projects
 
+This repository contains a collection of hardware design projects implemented in Verilog for a Computer Architecture course. The projects focus on building foundational computational units and progressively designing a fully functional processor. The repository starts with the structural design of an unsigned fixed-point divider. Following this, it showcases the step-by-step implementation of a RISC-V processor using three distinct microarchitectures: a Single-Cycle data path , a Multi-Cycle implementation , and a fully Pipelined architecture equipped with hazard detection and forwarding units. Each project directory includes the complete Verilog source code, corresponding testbenches and assembly test programs.
